@@ -1,4 +1,4 @@
-FROM node:14
+FROM node:26
 
 # Create app directory
 # RUN mkdir -p /usr/src/app
